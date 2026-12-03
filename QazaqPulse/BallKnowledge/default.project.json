@@ -1,0 +1,34 @@
+{
+  "name": "BallKnowledge",
+  "tree": {
+    "$className": "DataModel",
+
+    "ReplicatedStorage": {
+      "$className": "ReplicatedStorage",
+      "BallKnowledge": {
+        "$path": "src/shared"
+      }
+    },
+
+    "ServerStorage": {
+      "$className": "ServerStorage",
+      "BallKnowledge": {
+        "$path": "src/serverStorage"
+      }
+    },
+
+    "ServerScriptService": {
+      "$className": "ServerScriptService",
+      "BallKnowledge": {
+        "$path": "src/server"
+      }
+    },
+
+    "StarterGui": {
+      "$className": "StarterGui",
+      "BallKnowledgeUI": {
+        "$path": "src/gui"
+      }
+    }
+  }
+}
